@@ -18,3 +18,6 @@ Role běžce je ta nejnebezpečnější.
 - [x] Zkontrolovat zásobu vody, mapovací pomůcky a zbraně
 - [ ] Zapamatovat si změny sekcí oproti včerejšku
 - [ ] Vrátit se zpět do placu před uzavřením labyrintu
+
+* [Labyrint: Útěk na Wikipedii](https://cs.wikipedia.org/wiki/Labyrint:_%C3%9At%C4%9Bk)
+* [Labyrint: Útěk na ČSFD](https://www.csfd.cz/film/335996-labyrint-utek/prehled/)
