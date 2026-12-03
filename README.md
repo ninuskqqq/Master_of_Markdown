@@ -22,16 +22,8 @@ Role běžce je ta nejnebezpečnější.
 
 
 * [Rmutové – hlavní nebezpečí v Labyrintu (Fan Wiki)](https://mazerunner.fandom.com/wiki/Griever)
-* ```python
-def zkontroluj_cas_pred_setmenim(hodiny):
-    if hodiny >= 18:
-        return "POZOR: Zdi Labyrintu se zavírají, vrať se na Plac!"
-    return "Bezpečno: Můžeš prozkoumávat chodby."
-
-print(zkontroluj_cas_pred_setmenim(19))
-```
-def zkontroluj_cas_pred_setmenim(hodiny):
-    if hodiny >= 18:
+* def zkontroluj_cas_pred_setmenim(hodiny):
+if hodiny >= 18:
         return "POZOR: Zdi Labyrintu se zavírají, vrať se na Plac!"
     return "Bezpečno: Můžeš prozkoumávat chodby."
 
@@ -41,3 +33,11 @@ print(zkontroluj_cas_pred_setmenim(19))
 | **Plac (The Glade)** | Relativní bezpečí, zásoby a přístřeší | Uzavřený prostor uprostřed Labyrintu |
 | **Chodby Labyrintu** | Možnost najít cestu ven a mapovat | Pohyblivé zdi, pasti a Rmutové |
 | **Běžci (Runners)** | Rychlost, orientace a znalost tras | Vysoké fyzické vyčerpání a střet v noci |
+
+* ```python
+def zkontroluj_cas_pred_setmenim(hodiny):
+    if hodiny >= 18:
+        return "POZOR: Zdi Labyrintu se zavírají, vrať se na Plac!"
+    return "Bezpečno: Můžeš prozkoumávat chodby."
+  print(zkontroluj_cas_pred_setmenim(19))
+```
