@@ -13,11 +13,12 @@ Role běžce je ta nejnebezpečnější.
  * Nikdy nechoď do labyrintu bez povolení
  * Sleduj zvuky sirény, která značí uzavírání zdí
  * Dávej si pozor na bodnutí Rmuty
+ * [Jak funguje Labyrint a jak z něj uniknout (Fan Wiki)](https://mazerunner.fandom.com/wiki/The_Maze)
 
 ### Kontrolní seznam před výpravou do Labrintu
 - [x] Zkontrolovat zásobu vody, mapovací pomůcky a zbraně
 - [ ] Zapamatovat si změny sekcí oproti včerejšku
 - [ ] Vrátit se zpět do placu před uzavřením labyrintu
 
-* [Labyrint: Útěk na Wikipedii](https://cs.wikipedia.org/wiki/Labyrint:_%C3%9At%C4%9Bk)
-* [Labyrint: Útěk na ČSFD](https://www.csfd.cz/film/335996-labyrint-utek/prehled/)
+
+* [Rmutové – hlavní nebezpečí v Labyrintu (Fan Wiki)](https://mazerunner.fandom.com/wiki/Griever)
