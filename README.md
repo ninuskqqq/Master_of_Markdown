@@ -36,3 +36,8 @@ def zkontroluj_cas_pred_setmenim(hodiny):
     return "Bezpečno: Můžeš prozkoumávat chodby."
 
 print(zkontroluj_cas_pred_setmenim(19))
+| Prvek / Zóna | Hlavní výhoda | Hlavní riziko |
+| :--- | :--- | :--- |
+| **Plac (The Glade)** | Relativní bezpečí, zásoby a přístřeší | Uzavřený prostor uprostřed Labyrintu |
+| **Chodby Labyrintu** | Možnost najít cestu ven a mapovat | Pohyblivé zdi, pasti a Rmutové |
+| **Běžci (Runners)** | Rychlost, orientace a znalost tras | Vysoké fyzické vyčerpání a střet v noci |
