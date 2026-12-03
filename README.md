@@ -32,10 +32,3 @@ Role běžce je ta nejnebezpečnější.
 | **Chodby Labyrintu** | Možnost najít cestu ven a mapovat | Pohyblivé zdi, pasti a Rmutové |
 | **Běžci (Runners)** | Rychlost, orientace a znalost tras | Vysoké fyzické vyčerpání a střet v noci |
 
-* ```python
-def zkontroluj_cas_pred_setmenim(hodiny):
-    if hodiny >= 18:
-        return "POZOR: Zdi Labyrintu se zavírají, vrať se na Plac!"
-    return "Bezpečno: Můžeš prozkoumávat chodby."
-  print(zkontroluj_cas_pred_setmenim(19))
-```
